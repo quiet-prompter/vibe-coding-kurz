@@ -1,0 +1,10 @@
+[project]
+name = "ukol-01-llm-nastroj"
+version = "0.1.0"
+description = "Python skript, který zavolá LLM API a použije nástroj (kalkulačku)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.66.3",
+    "python-dotenv>=1.0.1",
+]
